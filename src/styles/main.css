@@ -1,0 +1,247 @@
+/* ==========================================================================
+   LIBRAX Design System – Refined Obsidian, Warm Ivory & Champagne Gold Palette
+   ========================================================================== */
+
+:root {
+  --bg-deep: #0b0c0f;
+  --bg-base: #111318;
+  --bg-surface: #171a21;
+  --bg-elevated: #1e222b;
+  --bg-glass: rgba(23, 26, 33, 0.88);
+  --bg-glass-hover: rgba(30, 34, 43, 0.96);
+
+  --border-subtle: rgba(243, 241, 236, 0.09);
+  --border-glow: rgba(212, 168, 83, 0.36);
+  --border-focus: #d4a853;
+
+  --text-primary: #f3f1ec;
+  --text-secondary: #c4c0b7;
+  --text-muted: #8a867e;
+
+  --accent-gold: #d4a853;
+  --accent-gold-soft: #e5c687;
+  --accent-blue: #7a9ec2;
+  --accent-cyan: #d4a853;
+  --accent-violet: #52a388;
+  --accent-indigo: #4a6b82;
+
+  --success: #52a388;
+  --warning: #d49a45;
+  --danger: #d46a6a;
+  --info: #7a9ec2;
+
+  --gradient-brand: linear-gradient(135deg, #d4a853 0%, #e7cb8f 55%, #b68937 100%);
+  --gradient-surface: linear-gradient(160deg, rgba(212, 168, 83, 0.08) 0%, rgba(82, 163, 136, 0.05) 100%);
+
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+
+  --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.28);
+  --shadow-md: 0 14px 34px rgba(0, 0, 0, 0.44);
+  --shadow-glow: 0 0 0 1px rgba(212, 168, 83, 0.16);
+
+  --sidebar-width: 268px;
+  --topbar-height: 68px;
+  --transition: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+[data-theme="light"] {
+  --bg-deep: #f4f1ea;
+  --bg-base: #faf8f3;
+  --bg-surface: #ffffff;
+  --bg-elevated: #f0ece2;
+  --bg-glass: rgba(255, 255, 255, 0.94);
+  --bg-glass-hover: rgba(244, 241, 234, 0.98);
+
+  --border-subtle: rgba(28, 25, 23, 0.1);
+  --border-glow: rgba(154, 108, 34, 0.35);
+  --border-focus: #9a6c22;
+
+  --text-primary: #1c1917;
+  --text-secondary: #44403c;
+  --text-muted: #78716c;
+
+  --accent-gold: #9a6c22;
+  --accent-gold-soft: #b88430;
+  --accent-blue: #3b5e82;
+  --accent-cyan: #9a6c22;
+  --accent-violet: #2f7560;
+
+  --success: #2f7560;
+  --warning: #b0741d;
+  --danger: #b54545;
+  --info: #3b5e82;
+
+  --gradient-brand: linear-gradient(135deg, #9a6c22 0%, #c4923e 60%, #7c5416 100%);
+
+  --shadow-sm: 0 2px 8px rgba(28, 25, 23, 0.05);
+  --shadow-md: 0 10px 26px rgba(28, 25, 23, 0.09);
+  --shadow-glow: 0 0 0 1px rgba(154, 108, 34, 0.14);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--font-sans);
+  background-color: var(--bg-deep);
+  background-image:
+    radial-gradient(circle at 12% 8%, rgba(212, 168, 83, 0.06), transparent 42%),
+    radial-gradient(circle at 88% 18%, rgba(82, 163, 136, 0.05), transparent 40%);
+  color: var(--text-primary);
+  line-height: 1.58;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+h1, h2 {
+  font-family: var(--font-display);
+  margin: 0 0 0.5rem 0;
+  line-height: 1.18;
+  letter-spacing: -0.015em;
+  font-weight: 600;
+}
+
+h3, h4, h5 {
+  font-family: var(--font-sans);
+  margin: 0 0 0.45rem 0;
+  line-height: 1.28;
+  letter-spacing: -0.01em;
+  font-weight: 600;
+}
+
+p {
+  margin: 0 0 0.75rem 0;
+}
+
+a {
+  color: var(--accent-gold);
+  text-decoration: none;
+}
+
+code, pre, .mono {
+  font-family: var(--font-mono);
+}
+
+button, input, select, textarea {
+  font: inherit;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+:focus-visible {
+  outline: 2px solid var(--border-focus);
+  outline-offset: 2px;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(138, 134, 126, 0.28);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 168, 83, 0.45);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+.text-gradient {
+  background: var(--gradient-brand);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.text-muted { color: var(--text-muted); }
+.text-success { color: var(--success); }
+.text-warning { color: var(--warning); }
+.text-danger { color: var(--danger); }
+.text-info { color: var(--info); }
+
+.print-only {
+  display: none;
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+  #app, #modal-root, #toast-root {
+    display: none !important;
+  }
+  #print-root {
+    display: block !important;
+    padding: 24px;
+    color: #111827;
+    font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+  }
+  .print-sheet {
+    max-width: 820px;
+    margin: 0 auto;
+    border: 1px solid #cbd5e1;
+    padding: 24px;
+    border-radius: 8px;
+  }
+  .print-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 16px;
+  }
+  .print-table th, .print-table td {
+    border: 1px solid #cbd5e1;
+    padding: 8px 10px;
+    text-align: left;
+    font-size: 13px;
+  }
+  .print-table th {
+    background: #f1f5f9;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
